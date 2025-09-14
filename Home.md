@@ -4,9 +4,7 @@
 
 > Rulebook Preview 이미지
 
-<img width="1200" alt="image" src="https://github.com/user-attachments/assets/db3b4e72-a04b-4654-a529-d951521e07d0" />
-
-> <h4><a href="https://github.com/sunbang123/capstone_project/wiki/Rulebook">상세한 규칙 보러가기</a></h4>
+<img width="929" height="525" alt="image" src="https://github.com/user-attachments/assets/2077be69-a3f8-4790-9da1-25eca1599371" />
 
 * * *
 
@@ -20,13 +18,11 @@
 
 ## Project Overview
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/43b31456-30d8-4899-8692-8be973db17d4" />
+<img width="1200" alt="image" src="https://github.com/user-attachments/assets/db3b4e72-a04b-4654-a529-d951521e07d0" />
 
 ## Project Document
 
-목표: [Rulebook](https://github.com/sunbang123/capstone_project/wiki/Rulebook)
-
-[뭔가 이상한 오목 UI 구성기획서.pptx](https://github.com/user-attachments/files/21451397/UI.pptx)
+[뭔가 이상한 오목 UI 구성기획서.pptx](https://docs.google.com/presentation/d/1czTeus0L_lXmTqMI85FJhjBY9QjtaVWb/edit?usp=sharing&ouid=114179843983649133107&rtpof=true&sd=true)
 
 ## Tech Stack
 
@@ -40,6 +36,8 @@
 
 - 팀장 : 김하늘
 - 팀원 : 김선영
+
+[Version 1 Wiki](https://github.com/sunbang123/capstone_project/wiki)
 
 > 2025.08 ~ 2025.09
 
